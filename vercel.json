@@ -1,0 +1,229 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/assets/pages/about.html"
+    },
+    {
+      "source": "/applications",
+      "destination": "/assets/pages/applications/index.html"
+    },
+    {
+      "source": "/ball-valve",
+      "destination": "/assets/pages/products/ball-valve.html"
+    },
+    {
+      "source": "/blind-flange",
+      "destination": "/assets/pages/products/blind-flange.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/assets/pages/blog.html"
+    },
+    {
+      "source": "/butterfly-valve",
+      "destination": "/assets/pages/products/butterfly-valve.html"
+    },
+    {
+      "source": "/chemical-processing",
+      "destination": "/assets/pages/applications/chemical-processing.html"
+    },
+    {
+      "source": "/closed-dip-pipe",
+      "destination": "/assets/pages/products/closed-dip-pipe.html"
+    },
+    {
+      "source": "/concentric-reducer",
+      "destination": "/assets/pages/products/concentric-reducer.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/assets/pages/contact.html"
+    },
+    {
+      "source": "/curved-dip-pipe",
+      "destination": "/assets/pages/products/curved-dip-pipe.html"
+    },
+    {
+      "source": "/diaphragm-valve",
+      "destination": "/assets/pages/products/diaphragm-valve.html"
+    },
+    {
+      "source": "/dip-leg",
+      "destination": "/assets/pages/products/dip-leg.html"
+    },
+    {
+      "source": "/dip-pipe",
+      "destination": "/assets/pages/products/dip-pipe.html"
+    },
+    {
+      "source": "/dip-pipe-sparger",
+      "destination": "/assets/pages/products/dip-pipe-sparger.html"
+    },
+    {
+      "source": "/distance-piece",
+      "destination": "/assets/pages/products/distance-piece.html"
+    },
+    {
+      "source": "/double-window-sfi",
+      "destination": "/assets/pages/products/double-window-sfi.html"
+    },
+    {
+      "source": "/eccentric-reducer",
+      "destination": "/assets/pages/products/eccentric-reducer.html"
+    },
+    {
+      "source": "/elbow-45",
+      "destination": "/assets/pages/products/elbow-45.html"
+    },
+    {
+      "source": "/elbow-90",
+      "destination": "/assets/pages/products/elbow-90.html"
+    },
+    {
+      "source": "/entry-pipe",
+      "destination": "/assets/pages/products/entry-pipe.html"
+    },
+    {
+      "source": "/equal-cross",
+      "destination": "/assets/pages/products/equal-cross.html"
+    },
+    {
+      "source": "/equal-lateral-tee",
+      "destination": "/assets/pages/products/equal-lateral-tee.html"
+    },
+    {
+      "source": "/equal-tee",
+      "destination": "/assets/pages/products/equal-tee.html"
+    },
+    {
+      "source": "/fertilizer",
+      "destination": "/assets/pages/applications/fertilizer.html"
+    },
+    {
+      "source": "/flush-bottom-valve",
+      "destination": "/assets/pages/products/flush-bottom-valve.html"
+    },
+    {
+      "source": "/full-face-adapter-flange",
+      "destination": "/assets/pages/products/full-face-adapter-flange.html"
+    },
+    {
+      "source": "/gasket",
+      "destination": "/assets/pages/products/gasket.html"
+    },
+    {
+      "source": "/header",
+      "destination": "/assets/pages/products/header.html"
+    },
+    {
+      "source": "/hose-nipple",
+      "destination": "/assets/pages/products/hose-nipple.html"
+    },
+    {
+      "source": "/hose-pipe",
+      "destination": "/assets/pages/products/hose-pipe.html"
+    },
+    {
+      "source": "/instrument-tee",
+      "destination": "/assets/pages/products/instrument-tee.html"
+    },
+    {
+      "source": "/jacketed-spool-pipe",
+      "destination": "/assets/pages/products/jacketed-spool-pipe.html"
+    },
+    {
+      "source": "/lined-spacer",
+      "destination": "/assets/pages/products/lined-spacer.html"
+    },
+    {
+      "source": "/machined-bellow",
+      "destination": "/assets/pages/products/machined-bellow.html"
+    },
+    {
+      "source": "/moulded-bellow",
+      "destination": "/assets/pages/products/moulded-bellow.html"
+    },
+    {
+      "source": "/non-return-valve",
+      "destination": "/assets/pages/products/non-return-valve.html"
+    },
+    {
+      "source": "/petrochemical",
+      "destination": "/assets/pages/applications/petrochemical.html"
+    },
+    {
+      "source": "/pharmaceutical",
+      "destination": "/assets/pages/applications/pharmaceutical.html"
+    },
+    {
+      "source": "/plug-valve",
+      "destination": "/assets/pages/products/plug-valve.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/assets/pages/privacy-policy.html"
+    },
+    {
+      "source": "/process-manufacturing",
+      "destination": "/assets/pages/applications/process-manufacturing.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/assets/pages/products/index.html"
+    },
+    {
+      "source": "/reducing-flange",
+      "destination": "/assets/pages/products/reducing-flange.html"
+    },
+    {
+      "source": "/solid-tapered-spacer",
+      "destination": "/assets/pages/products/solid-tapered-spacer.html"
+    },
+    {
+      "source": "/specialty-chemicals",
+      "destination": "/assets/pages/applications/specialty-chemicals.html"
+    },
+    {
+      "source": "/spectacle-blind",
+      "destination": "/assets/pages/products/spectacle-blind.html"
+    },
+    {
+      "source": "/spool-pipe",
+      "destination": "/assets/pages/products/spool-pipe.html"
+    },
+    {
+      "source": "/swing-check-valve",
+      "destination": "/assets/pages/products/swing-check-valve.html"
+    },
+    {
+      "source": "/t-bush",
+      "destination": "/assets/pages/products/t-bush.html"
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/assets/pages/terms-conditions.html"
+    },
+    {
+      "source": "/tubular-sfi",
+      "destination": "/assets/pages/products/tubular-sfi.html"
+    },
+    {
+      "source": "/unequal-cross",
+      "destination": "/assets/pages/products/unequal-cross.html"
+    },
+    {
+      "source": "/unequal-lateral-tee",
+      "destination": "/assets/pages/products/unequal-lateral-tee.html"
+    },
+    {
+      "source": "/unequal-tee",
+      "destination": "/assets/pages/products/unequal-tee.html"
+    },
+    {
+      "source": "/y-type-strainer",
+      "destination": "/assets/pages/products/y-type-strainer.html"
+    }
+  ]
+}
